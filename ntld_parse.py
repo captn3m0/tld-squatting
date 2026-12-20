@@ -11,7 +11,7 @@ def parse_row(soup):
     for row in table.find_all("tr"):
         if len(row.find_all("td")) < 5:
             continue
-        status = row.select_one(".label").text
+        status = row.select_one(".badge, .label").text
         tld_element = row.select_one("td:nth-child(3) a")
         tld_match = re.search(r"xn--[\w-]+", tld_element["href"])
         tld = tld_match.group() if tld_match else tld_element.text[1:]
@@ -27,7 +27,7 @@ def parse_row(soup):
             row.select_one("td.right:nth-child(8)").text.replace(",", "")
         )
         domain_count_approx = 10**(floor(log10(domain_count)))
-        owner = row.select_one("td:nth-child(5)").text.strip()
+        owner = " ".join(row.select_one("td:nth-child(5)").text.split())
         if "Identity Digital Inc." in owner:
             owner = "Donuts"
         if "Charleston Road Registry" in owner:

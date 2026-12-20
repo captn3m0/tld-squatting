@@ -13,6 +13,7 @@
 {% assign DATA = site.data.ntld|sort:'tld'%}
 {% for T in DATA %}
 {% assign count = site.data.domain_count[T.tld] |plus:0%}
+{% unless site.data.excluded contains T.tld %}
 {% if T.status!="GA" and site.data.fakebrands contains T.tld or site.rtypes contains T.type %}
 <tr>
 	<td>
@@ -27,5 +28,6 @@
 	<td>{{count}}-{{count|times:10}}</td>
 </tr>
 {% endif %}
+{% endunless %}
 {% endfor %}
 </tbody></table>

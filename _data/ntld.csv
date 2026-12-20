@@ -10,12 +10,12 @@ abogado,GA,restricted,"Registry Services, LLC"
 abudhabi,GA,restricted,Abu Dhabi Systems and Information Centre
 academy,GA,unrestricted,Donuts
 accenture,NA,brand,Accenture plc
-accountant,GA,unrestricted,Global Registry Services Limited (Domain Venture Partners)
+accountant,GA,unrestricted,dot Accountant Limited (Domain Venture Partners)
 accountants,GA,unrestricted,Donuts
 aco,NA,brand,ACO Severin Ahlmann GmbH & Co. KG
 actor,GA,unrestricted,Donuts
 ads,NA,unrestricted,Google
-adult,GA,unrestricted,ICM Registry LLC (Minds + Machines Group Limited)
+adult,GA,unrestricted,ICM Registry AD LLC (Minds + Machines Group Limited)
 aeg,NA,brand,Aktiebolaget Electrolux
 aetna,NA,brand,Aetna Life Insurance Company
 afl,NA,brand,Australian Football League
@@ -43,9 +43,9 @@ amica,NA,brand,Amica Mutual Insurance Company
 amsterdam,GA,unrestricted,Gemeente Amsterdam
 analytics,NA,brand,Campus IP LLC
 android,NA,brand,Google
-anquan,NA,brand,QIHOO 360 Technology Co. Ltd.
+anquan,NA,brand,"Beijing Qihu Keji Co., Ltd."
 anz,NA,brand,Australia and New Zealand Banking Group Ltd.
-aol,NA,brand,OATH Inc.
+aol,NA,brand,AOL Inc.
 apartments,GA,unrestricted,Donuts
 app,GA,unrestricted,Google
 apple,NA,brand,Apple Inc.
@@ -56,7 +56,7 @@ archi,GA,semi-restricted,Donuts
 army,GA,semi-restricted,Donuts
 art,GA,unrestricted,UK Creative Ideas Limited
 arte,NA,brand,Association Relative à la Télévision Européenne G.E.I.E.
-asda,NA,brand,"Wal-Mart Stores, Inc."
+asda,NA,brand,Asda Stores Limited
 associates,GA,unrestricted,Donuts
 athleta,NA,brand,"The Gap, Inc."
 attorney,GA,semi-restricted,Donuts
@@ -68,8 +68,8 @@ auspost,NA,brand,Australian Postal Corporation
 author,NA,unrestricted,Amazon
 auto,GA,unrestricted,XYZ.COM LLC
 autos,GA,restricted,XYZ.COM LLC
-aws,NA,brand,Amazon
-axa,NA,brand,AXA SA
+aws,NA,brand,AWS Registry LLC
+axa,NA,brand,AXA Group Operations SAS
 azure,NA,brand,Microsoft Corporation
 baby,GA,restricted,XYZ.COM LLC
 baidu,NA,brand,"Baidu, Inc."
@@ -100,7 +100,7 @@ bestbuy,NA,brand,"BBY Solutions, Inc."
 bet,GA,unrestricted,Donuts
 bharti,NA,brand,Bharti Enterprises (Holding) Private Ltd.
 bible,GA,unrestricted,American Bible Society
-bid,GA,unrestricted,Global Registry Services Limited (Domain Venture Partners)
+bid,GA,unrestricted,dot Bid Limited (Domain Venture Partners)
 bike,GA,unrestricted,Donuts
 bing,NA,brand,Microsoft Corporation
 bingo,GA,unrestricted,Donuts
@@ -117,7 +117,7 @@ bnpparibas,NA,brand,BNP Paribas
 boats,GA,restricted,XYZ.COM LLC
 boehringer,NA,brand,Boehringer Ingelheim International GmbH
 bofa,NA,brand,Bank of America Corporation
-bom,NA,unrestricted,Núcleo de Informação e Coordenação do Ponto BR
+bom,NA,unrestricted,Núcleo de Informação e Coordenação do Ponto BR - NIC.br
 bond,GA,unrestricted,Shortdot SA
 boo,GA,unrestricted,Google
 book,NA,unrestricted,Amazon
@@ -160,7 +160,7 @@ career,GA,unrestricted,dotCareer LLC
 careers,GA,unrestricted,Donuts
 cars,GA,unrestricted,XYZ.COM LLC
 casa,GA,unrestricted,"Registry Services, LLC"
-case,GA,brand,CNH Industrial N.V.
+case,GA,brand,"Digity, LLC"
 cash,GA,unrestricted,Donuts
 casino,GA,unrestricted,Donuts
 catering,GA,unrestricted,Donuts
@@ -176,7 +176,7 @@ cfd,GA,restricted,Shortdot SA
 chanel,NA,brand,Chanel International B.V.
 channel,GA,brand,Google
 charity,GA,unrestricted,Public Interest Registry (PIR)
-chase,NA,brand,JPMorgan Chase & Co.
+chase,NA,brand,"JPMorgan Chase Bank, National Association"
 chat,GA,unrestricted,Donuts
 cheap,GA,unrestricted,Donuts
 chintai,NA,brand,CHINTAI Corporation
@@ -184,7 +184,7 @@ christmas,GA,unrestricted,XYZ.COM LLC
 chrome,NA,brand,Google
 church,GA,unrestricted,Donuts
 cipriani,NA,brand,Hotel Cipriani Srl
-circle,NA,brand,Amazon
+circle,NA,brand,Donuts
 cisco,NA,brand,"Cisco Technology, Inc."
 citadel,NA,brand,Citadel Domain LLC
 citi,NA,brand,Citigroup Inc.
@@ -226,7 +226,7 @@ cpa,GA,restricted,American Institute of Certified Public Accountants
 credit,GA,unrestricted,Donuts
 creditcard,GA,unrestricted,Donuts
 creditunion,GA,restricted,DotCooperation LLC
-cricket,GA,unrestricted,Global Registry Services Limited (Domain Venture Partners)
+cricket,GA,unrestricted,dot Cricket Limited (Domain Venture Partners)
 crown,NA,brand,Crown Equipment Corporation
 crs,NA,brand,Federated Co-operatives Limited
 cruise,NA,brand,Viking River Cruises (Bermuda) Ltd.
@@ -237,7 +237,7 @@ cyou,GA,unrestricted,Shortdot SA
 dad,GA,unrestricted,Google
 dance,GA,unrestricted,Donuts
 data,NA,brand,Dish DBS Corporation
-date,GA,unrestricted,Global Registry Services Limited (Domain Venture Partners)
+date,GA,unrestricted,dot Date Limited (Domain Venture Partners)
 dating,GA,unrestricted,Donuts
 datsun,NA,brand,"NISSAN MOTOR CO., LTD."
 day,GA,unrestricted,Google
@@ -272,17 +272,16 @@ docs,NA,unrestricted,Google
 doctor,GA,unrestricted,Donuts
 dog,GA,unrestricted,Donuts
 domains,GA,unrestricted,Donuts
-dot,NA,brand,Dish DBS Corporation
-download,GA,unrestricted,Global Registry Services Limited (Domain Venture Partners)
+dot,GA,brand,Dish DBS Corporation
+download,GA,unrestricted,dot Support Limited (Domain Venture Partners)
 drive,NA,brand,Google
 dtv,NA,brand,Dish DBS Corporation
 dubai,NA,semi-restricted,Dubai Smart Government Department
-dunlop,NA,brand,The Goodyear Tire & Rubber Company
-dupont,NA,brand,E. I. du Pont de Nemours and Company
+dupont,NA,brand,"DuPont Specialty Products USA, LLC"
 durban,GA,unrestricted,ZA Central Registry NPC trading as ZA Central Registry
 dvag,NA,brand,Deutsche Vermögensberatung Aktiengesellschaft DVAG (Deutsche Vermögensberatung AG)
-dvr,NA,brand,Hughes Satellite Systems Corporation
-earth,GA,unrestricted,"Interlink Co., Ltd."
+dvr,NA,brand,DISH Technologies L.L.C.
+earth,GA,unrestricted,Interlink Systems Innovation Institute K.K.
 eat,NA,unrestricted,Google
 eco,GA,restricted,Big Room Inc.
 edeka,NA,brand,EDEKA Verband kaufmännischer Genossenschaften e.V.
@@ -310,7 +309,7 @@ extraspace,NA,brand,Extra Space Storage LLC
 fage,NA,brand,Fage International S.A.
 fail,GA,unrestricted,Donuts
 fairwinds,NA,brand,"FairWinds Partners, LLC"
-faith,GA,unrestricted,Global Registry Services Limited (Domain Venture Partners)
+faith,GA,unrestricted,dot Faith Limited (Domain Venture Partners)
 family,GA,unrestricted,Donuts
 fan,GA,unrestricted,Donuts
 fans,GA,unrestricted,ZDNS International Limited
@@ -325,7 +324,7 @@ ferrero,NA,brand,Ferrero Trading Lux S.A.
 fidelity,NA,brand,Fidelity Brokerage Services LLC
 fido,NA,brand,Rogers Communications Canada Inc.
 film,GA,restricted,Motion Picture Domain Registry Pty Ltd
-final,NA,unrestricted,Núcleo de Informação e Coordenação do Ponto BR
+final,NA,unrestricted,Núcleo de Informação e Coordenação do Ponto BR - NIC.br
 finance,GA,unrestricted,Donuts
 financial,GA,unrestricted,Donuts
 fire,NA,brand,Amazon
@@ -357,7 +356,7 @@ frogans,NA,unrestricted,OP3FT
 frontier,NA,brand,Frontier Communications Corporation
 ftr,NA,brand,Frontier Communications Corporation
 fujitsu,NA,brand,Fujitsu Ltd.
-fun,GA,unrestricted,Radix FZC
+fun,GA,unrestricted,Radix Technologies Inc. (Radix FZC)
 fund,GA,unrestricted,Donuts
 furniture,GA,unrestricted,Donuts
 futbol,GA,unrestricted,Donuts
@@ -370,36 +369,35 @@ game,GA,unrestricted,XYZ.COM LLC
 games,GA,unrestricted,Donuts
 gap,NA,brand,"The Gap, Inc."
 garden,GA,unrestricted,"Registry Services, LLC"
-gay,GA,unrestricted,"Top Level Design, LLC"
+gay,GA,unrestricted,"Registry Services, LLC"
 gbiz,NA,brand,Google
 gdn,GA,unrestricted,"Joint Stock Company ""Navigation-information systems"""
 gea,NA,brand,GEA Group Aktiengesellschaft
-gent,GA,unrestricted,Combell nv
+gent,GA,unrestricted,Easyhost bv
 genting,NA,brand,Resorts World Inc Pte. Ltd.
 george,NA,brand,"Wal-Mart Stores, Inc."
-ggee,NA,brand,"GMO Registry, Inc."
-gift,GA,unrestricted,"DotGift, LLC"
+ggee,NA,brand,"GMO Internet, Inc."
+gift,GA,unrestricted,UNR Corp.
 gifts,GA,unrestricted,Donuts
 gives,GA,semi-restricted,Public Interest Registry (PIR)
 giving,GA,brand,Public Interest Registry (PIR)
 glass,GA,unrestricted,Donuts
 gle,NA,brand,Google
-global,GA,unrestricted,Dot Global Domain Registry Limited
+global,GA,unrestricted,Donuts
 globo,NA,brand,Globo Comunicação e Participações S.A
 gmail,NA,brand,Google
 gmbh,GA,semi-restricted,Donuts
-gmo,NA,brand,"GMO Registry, Inc."
+gmo,NA,brand,"GMO Internet, Inc."
 gmx,NA,brand,11 Mail Media GmbH
 godaddy,NA,brand,"Go Daddy East, LLC"
 gold,GA,unrestricted,Donuts
 goldpoint,NA,brand,"YODOBASHI CAMERA CO.,LTD."
 golf,GA,unrestricted,Donuts
-goo,NA,brand,NTT Resonant Inc.
 goodyear,NA,brand,The Goodyear Tire & Rubber Company
 goog,NA,brand,Google
 google,NA,brand,Google
 gop,GA,unrestricted,"Republican State Leadership Committee, Inc."
-got,NA,unrestricted,Amazon
+got,NA,unrestricted,Donuts
 grainger,NA,brand,"Grainger Registry Services, LLC"
 graphics,GA,unrestricted,Donuts
 gratis,GA,unrestricted,Donuts
@@ -421,8 +419,7 @@ hdfc,NA,brand,Housing Development Finance Corp. Ltd.
 hdfcbank,NA,brand,HDFC Bank Limited
 health,GA,restricted,"Registry Services, LLC"
 healthcare,GA,unrestricted,Donuts
-help,GA,unrestricted,UNR Corp.
-helsinki,NA,brand,City of Helsinki
+help,GA,unrestricted,Innovation Service Ltd
 here,NA,unrestricted,Google
 hermes,NA,brand,HERMES INTERNATIONAL
 hiphop,GA,semi-restricted,"Dot Hip Hop, LLC"
@@ -440,14 +437,14 @@ homesense,NA,brand,"The TJX Companies, Inc."
 honda,NA,brand,"Honda Motor Co., Ltd."
 horse,GA,unrestricted,"Registry Services, LLC"
 hospital,GA,unrestricted,Donuts
-host,GA,unrestricted,Radix FZC
+host,GA,unrestricted,Radix Technologies Inc. (Radix FZC)
 hosting,GA,unrestricted,XYZ.COM LLC
 hot,GA,brand,Amazon
 hotels,NA,brand,Booking.com B.V.
 hotmail,NA,brand,Microsoft Corporation
 house,GA,unrestricted,Donuts
 how,GA,unrestricted,Google
-hsbc,NA,brand,HSBC Holdings PLC
+hsbc,NA,brand,HSBC Global Services (UK) Limited
 hughes,NA,brand,Hughes Satellite Systems Corporation
 hyatt,NA,brand,"Hyatt GTLD, L.L.C."
 hyundai,NA,brand,Hyundai Motor Company
@@ -466,7 +463,7 @@ inc,GA,unrestricted,Intercap Registry Inc.
 industries,GA,unrestricted,Donuts
 infiniti,NA,brand,"NISSAN MOTOR CO., LTD."
 ing,GA,unrestricted,Google
-ink,GA,unrestricted,"Top Level Design, LLC"
+ink,GA,unrestricted,"Registry Services, LLC"
 institute,GA,unrestricted,Donuts
 insurance,GA,restricted,fTLD Registry Services LLC
 insure,GA,unrestricted,Donuts
@@ -476,8 +473,8 @@ investments,GA,unrestricted,Donuts
 ipiranga,NA,brand,Ipiranga Produtos de Petroleo S.A.
 irish,GA,unrestricted,Donuts
 ismaili,NA,brand,Fondation Aga Khan
-ist,GA,unrestricted,Istanbul Dijital Medya Tic. A.S.
-istanbul,GA,unrestricted,Istanbul Dijital Medya Tic. A.S.
+ist,GA,unrestricted,Istanbul Metropolitan Municipality
+istanbul,GA,unrestricted,Istanbul Metropolitan Municipality
 itau,NA,brand,Itau Unibanco Holding S.A.
 itv,NA,brand,ITV Services Ltd.
 jaguar,NA,brand,Jaguar Land Rover Ltd
@@ -486,17 +483,16 @@ jcb,NA,brand,"JCB Co., Ltd."
 jeep,NA,brand,FCA US LLC.
 jetzt,GA,unrestricted,Donuts
 jewelry,GA,unrestricted,Donuts
-jio,NA,brand,"Affinity Names, Inc."
+jio,NA,brand,Reliance Industries Ltd.
 jll,NA,brand,Jones Lang LaSalle Incorporated
 jmp,NA,brand,Matrix IP LLC
 jnj,NA,brand,"Johnson & Johnson Services, Inc."
 joburg,GA,unrestricted,ZA Central Registry NPC trading as ZA Central Registry
-jot,NA,brand,Amazon
+jot,NA,brand,Donuts
 joy,NA,unrestricted,Amazon
-jpmorgan,NA,brand,JPMorgan Chase & Co.
+jpmorgan,NA,brand,"JPMorgan Chase Bank, National Association"
 jprs,NA,brand,"Japan Registry Services Co., Ltd."
-juegos,GA,semi-restricted,UNR Corp.
-juniper,NA,brand,"JUNIPER NETWORKS, INC."
+juegos,GA,semi-restricted,Donuts
 kaufen,GA,unrestricted,Donuts
 kddi,NA,brand,KDDI Corp.
 kerryhotels,NA,brand,Kerry Trading Co. Limited
@@ -511,7 +507,7 @@ kiwi,GA,unrestricted,DOT KIWI Ltd.
 koeln,GA,unrestricted,dotKoeln GmbH
 komatsu,NA,brand,Komatsu Ltd.
 kosher,NA,brand,Kosher Marketing Assets LLC
-kpmg,GA,brand,KPMG International
+kpmg,GA,brand,KPMG International Cooperative (KPMG International Genossenschaft)
 kpn,NA,brand,Koninklijke KPN N.V.
 krd,GA,semi-restricted,KRG Department of Information Technology
 kred,NA,brand,KredTLD Pty Ltd (PeopleBrowsr Inc.)
@@ -525,7 +521,7 @@ landrover,NA,brand,Jaguar Land Rover Ltd
 lanxess,NA,brand,LANXESS Corporation
 lasalle,NA,brand,Jones Lang LaSalle Incorporated
 lat,GA,unrestricted,XYZ.COM LLC
-latino,SR,semi-restricted,Dish DBS Corporation
+latino,NA,semi-restricted,Dish DBS Corporation
 latrobe,NA,brand,La Trobe University
 law,GA,restricted,"Registry Services, LLC"
 lawyer,GA,semi-restricted,Donuts
@@ -552,7 +548,7 @@ live,GA,unrestricted,Donuts
 living,NA,brand,Internet Naming Co.
 llc,NA,unrestricted,Donuts
 llp,NA,unrestricted,Intercap Registry Inc.
-loan,GA,unrestricted,Global Registry Services Limited (Domain Venture Partners)
+loan,GA,unrestricted,dot Loan Limited (Domain Venture Partners)
 loans,GA,unrestricted,Donuts
 locker,GA,unrestricted,Orange Domains LLC
 locus,NA,brand,Locus Analytics LLC
@@ -560,7 +556,7 @@ lol,GA,unrestricted,XYZ.COM LLC
 london,GA,unrestricted,Dot London Domains Limited (Minds + Machines Group Limited)
 lotte,NA,brand,"Lotte Holdings Co., Ltd."
 lotto,GA,restricted,Donuts
-love,GA,unrestricted,Merchant Law Group LLP
+love,GA,unrestricted,Waterford Limited
 lpl,NA,brand,"LPL Holdings, Inc."
 lplfinancial,NA,brand,"LPL Holdings, Inc."
 ltd,GA,unrestricted,Donuts
@@ -581,7 +577,7 @@ marketing,GA,unrestricted,Donuts
 markets,GA,unrestricted,Donuts
 marriott,NA,brand,Marriott Worldwide Corporation
 marshalls,NA,brand,"The TJX Companies, Inc."
-mattel,NA,brand,"Mattel Sites, Inc."
+mattel,NA,brand,"Mattel IT Services, Inc."
 mba,GA,unrestricted,Donuts
 mckinsey,NA,brand,"McKinsey Holdings, Inc."
 med,NA,brand,Medistry LLC
@@ -590,8 +586,8 @@ meet,NA,unrestricted,Google
 melbourne,GA,restricted,"The Crown in right of the State of Victoria, represented by its Department of State Development, Business and Innovation"
 meme,GA,unrestricted,Google
 memorial,GA,unrestricted,Donuts
-men,GA,unrestricted,Global Registry Services Limited (Domain Venture Partners)
-menu,GA,unrestricted,"Wedding TLD2, LLC"
+men,GA,unrestricted,Exclusive Registry Limited (Domain Venture Partners)
+menu,GA,unrestricted,Dot Menu Registry LLC
 merck,NA,unknown,"Merck Registry Holdings, Inc."
 merckmsd,NA,brand,"MSD Registry Holdings, Inc."
 miami,GA,unrestricted,"Registry Services, LLC"
@@ -605,7 +601,7 @@ mls,NA,restricted,The Canadian Real Estate Association
 mma,NA,brand,MMA IARD
 mobile,NA,brand,Dish DBS Corporation
 moda,GA,unrestricted,Donuts
-moe,GA,unrestricted,"Interlink Co., Ltd."
+moe,GA,unrestricted,Interlink Systems Innovation Institute K.K.
 moi,GA,unrestricted,Amazon
 mom,GA,unrestricted,XYZ.COM LLC
 monash,NA,brand,Monash University
@@ -646,11 +642,11 @@ ninja,GA,unrestricted,Donuts
 nissan,NA,brand,"NISSAN MOTOR CO., LTD."
 nissay,NA,brand,Nippon Life Insurance Company
 nokia,NA,brand,Nokia Corporation
-norton,NA,brand,Symantec Corporation
+norton,NA,brand,Gen Digital Inc.
 now,NA,unrestricted,Amazon
 nowruz,GA,unrestricted,Emergency Back-End Registry Operator Program - ICANN
 nowtv,NA,brand,Starbucks (HK) Limited
-nra,NA,brand,"NRA Holdings Company, INC."
+nra,NA,brand,National Rifle Association of America
 nrw,GA,semi-restricted,Minds + Machines GmbH (Minds + Machines Group Limited)
 ntt,NA,brand,NIPPON Telegraph and Telephone Corp.
 nyc,GA,semi-restricted,The City of New York by and through the New York City Department of Information Technology & Telecommunications
@@ -658,14 +654,14 @@ obi,NA,brand,OBI Group Holding SE & Co. KGaA
 observer,GA,unrestricted,"Fegistry, LLC"
 office,NA,brand,Microsoft Corporation
 okinawa,GA,unrestricted,"BRregistry, Inc."
-olayan,NA,brand,Crescent Holding GmbH
-olayangroup,NA,brand,Crescent Holding GmbH
+olayan,NA,brand,Competrol (Luxembourg) Sarl
+olayangroup,NA,brand,Competrol (Luxembourg) Sarl
 ollo,NA,brand,Dish DBS Corporation
 omega,NA,brand,The Swatch Group Ltd
 one,GA,unrestricted,One Registry
 ong,GA,restricted,Public Interest Registry (PIR)
-onl,GA,unrestricted,iRegistry GmbH
-online,GA,unrestricted,Radix FZC
+onl,GA,unrestricted,Donuts
+online,GA,unrestricted,Radix Technologies Inc. (Radix FZC)
 ooo,GA,unrestricted,Infibeam Avenues Limited
 open,NA,brand,"American Express Travel Related Services Company, Inc."
 oracle,NA,brand,Oracle Corporation
@@ -682,21 +678,21 @@ paris,GA,semi-restricted,City of Paris
 pars,NA,unrestricted,Emergency Back-End Registry Operator Program - ICANN
 partners,GA,unrestricted,Donuts
 parts,GA,unrestricted,Donuts
-party,GA,unrestricted,Global Registry Services Limited (Domain Venture Partners)
-pay,SR,unrestricted,Amazon
+party,GA,unrestricted,Blue Sky Registry Limited (Domain Venture Partners)
+pay,NA,unrestricted,Amazon
 pccw,NA,brand,PCCW Enterprises Limited
 pet,GA,unrestricted,Donuts
 pfizer,NA,brand,Pfizer Inc.
 pharmacy,GA,restricted,National Association of Boards of Pharmacy
 phd,GA,restricted,Google
 philips,NA,brand,Koninklijke Philips N.V.
-phone,NA,brand,Dish DBS Corporation
+phone,SR,brand,Dish DBS Corporation
 photo,GA,unrestricted,"Registry Services, LLC"
 photography,GA,unrestricted,Donuts
 photos,GA,unrestricted,Donuts
 physio,GA,semi-restricted,PhysBiz Pty Ltd
 pics,GA,unrestricted,XYZ.COM LLC
-pictet,NA,brand,Pictet Europe S.A.
+pictet,NA,brand,Banque Pictet & Cie SA
 pictures,GA,unrestricted,Donuts
 pid,NA,unrestricted,"Top Level Spectrum, Inc."
 pin,NA,brand,Amazon
@@ -713,9 +709,9 @@ pnc,NA,brand,"PNC Domain Co., LLC"
 pohl,NA,brand,Deutsche Vermögensberatung Aktiengesellschaft DVAG (Deutsche Vermögensberatung AG)
 poker,GA,unrestricted,Donuts
 politie,NA,brand,Politie Nederland
-porn,GA,unrestricted,ICM Registry LLC (Minds + Machines Group Limited)
+porn,GA,unrestricted,ICM Registry PN LLC (Minds + Machines Group Limited)
 praxi,NA,brand,Praxi S.p.A.
-press,GA,unrestricted,Radix FZC
+press,GA,unrestricted,Radix Technologies Inc. (Radix FZC)
 prime,NA,brand,Amazon
 prod,NA,brand,Google
 productions,GA,unrestricted,Donuts
@@ -723,24 +719,23 @@ prof,GA,unrestricted,Google
 progressive,NA,brand,Progressive Casualty Insurance Company
 promo,GA,unrestricted,Donuts
 properties,GA,unrestricted,Donuts
-property,GA,unrestricted,Internet Naming Co.
+property,GA,unrestricted,Digital Property Infrastructure Limited
 protection,GA,semi-restricted,XYZ.COM LLC
 pru,NA,brand,"Prudential Financial, Inc."
 prudential,NA,brand,"Prudential Financial, Inc."
 pub,GA,unrestricted,Donuts
 pwc,NA,brand,PricewaterhouseCoopers LLP
-qpon,GA,unrestricted,"dotCOOL, Inc."
+qpon,GA,unrestricted,DOTQPON LLC.
 quebec,GA,semi-restricted,PointQuébec Inc
 quest,GA,brand,XYZ.COM LLC
-racing,GA,unrestricted,Global Registry Services Limited (Domain Venture Partners)
-radio,GA,unrestricted,European Broadcasting Union (EBU)
+racing,GA,unrestricted,Premier Registry Limited (Domain Venture Partners)
+radio,GA,unrestricted,"Digity, LLC"
 read,NA,unrestricted,Amazon
 realestate,GA,brand,dotRealEstate LLC
 realtor,GA,restricted,Real Estate Domains LLC
 realty,GA,unrestricted,Internet Naming Co.
 recipes,GA,unrestricted,Donuts
 red,GA,unrestricted,Donuts
-redstone,NA,brand,"Redstone Haute Couture Co., Ltd."
 redumbrella,NA,brand,"Travelers TLD, LLC"
 rehab,GA,semi-restricted,Donuts
 reise,GA,semi-restricted,Donuts
@@ -755,7 +750,7 @@ report,GA,unrestricted,Donuts
 republican,GA,unrestricted,Donuts
 rest,GA,unrestricted,Punto 2012 Sociedad Anonima Promotora de Inversion de Capital Variable
 restaurant,GA,unrestricted,Donuts
-review,GA,unrestricted,Global Registry Services Limited (Domain Venture Partners)
+review,GA,unrestricted,dot Review Limited (Domain Venture Partners)
 reviews,GA,unrestricted,Donuts
 rexroth,NA,brand,Robert Bosch GMBH
 rich,GA,unrestricted,iRegistry GmbH
@@ -770,13 +765,13 @@ rogers,NA,brand,Rogers Communications Canada Inc.
 room,NA,unrestricted,Amazon
 rsvp,GA,unrestricted,Google
 rugby,GA,unrestricted,World Rugby Strategic Developments Limited
-ruhr,GA,semi-restricted,dotSaarland GmbH (CentralNic Group PLC)
+ruhr,GA,semi-restricted,dotSaarland GmbH (Team Internet Group PLC)
 run,GA,unrestricted,Donuts
 rwe,NA,brand,RWE AG
 ryukyu,GA,unrestricted,"BRregistry, Inc."
-saarland,GA,unrestricted,dotSaarland GmbH (CentralNic Group PLC)
+saarland,GA,unrestricted,dotSaarland GmbH (Team Internet Group PLC)
 safe,NA,unrestricted,Amazon
-safety,NA,restricted,"Safety Registry Services, LLC."
+safety,NA,restricted,Donuts
 sakura,NA,brand,SAKURA Internet Inc.
 sale,GA,unrestricted,Donuts
 salon,GA,unrestricted,Donuts
@@ -799,7 +794,7 @@ scholarships,NA,brand,"Scholarships.com, LLC"
 school,GA,unrestricted,Donuts
 schule,GA,unrestricted,Donuts
 schwarz,NA,brand,Schwarz Domains und Services GmbH & Co. KG
-science,GA,unrestricted,Global Registry Services Limited (Domain Venture Partners)
+science,GA,unrestricted,dot Science Limited (Domain Venture Partners)
 scot,GA,semi-restricted,Dot Scot Registry Limited
 search,NA,brand,Google
 seat,NA,brand,"SEAT, S.A. (Sociedad Unipersonal)"
@@ -811,7 +806,7 @@ sener,NA,brand,"Sener Ingeniería y Sistemas, S.A."
 services,GA,unrestricted,Donuts
 seven,NA,brand,Seven West Media Ltd
 sew,NA,brand,SEW-EURODRIVE GmbH & Co KG
-sex,GA,unrestricted,ICM Registry LLC (Minds + Machines Group Limited)
+sex,GA,unrestricted,ICM Registry SX LLC (Minds + Machines Group Limited)
 sexy,GA,unrestricted,Internet Naming Co.
 sfr,NA,brand,Societe Francaise du Radiotelephone - SFR
 shangrila,NA,brand,Shangri‐La International Hotel Management Limited
@@ -822,20 +817,20 @@ shiksha,GA,unrestricted,Donuts
 shoes,GA,unrestricted,Donuts
 shop,GA,unrestricted,"GMO Registry, Inc."
 shopping,GA,unrestricted,Donuts
-shouji,NA,brand,QIHOO 360 Technology Co. Ltd.
+shouji,NA,brand,"Beijing Qihu Keji Co., Ltd."
 show,GA,unrestricted,Donuts
 silk,NA,unrestricted,Amazon
 sina,NA,brand,Sina Corporation
 singles,GA,unrestricted,Donuts
-site,GA,unrestricted,Radix FZC
+site,GA,unrestricted,Radix Technologies Inc. (Radix FZC)
 ski,GA,unrestricted,Donuts
 skin,GA,brand,XYZ.COM LLC
-sky,NA,brand,Sky International AG
+sky,NA,brand,Sky UK Limited
 skype,NA,brand,Microsoft Corporation
-sling,NA,brand,Hughes Satellite Systems Corporation
+sling,NA,brand,DISH Technologies L.L.C.
 smart,NA,brand,"Smart Communications, Inc."
 smile,NA,unrestricted,Amazon
-sncf,NA,brand,SNCF (Société Nationale des Chemins de fer Francais)
+sncf,NA,brand,Société Nationale SNCF
 soccer,GA,unrestricted,Donuts
 social,GA,unrestricted,Donuts
 softbank,NA,brand,SoftBank Group Corp.
@@ -847,8 +842,8 @@ song,NA,unrestricted,Amazon
 sony,NA,brand,Sony Corporation
 soy,GA,unrestricted,Google
 spa,NA,unknown,Asia Spa and Wellness Promotion Council Limited
-space,GA,unrestricted,Radix FZC
-sport,GA,semi-restricted,Global Association of International Sports Federations (GAISF)
+space,GA,unrestricted,Radix Technologies Inc. (Radix FZC)
+sport,GA,semi-restricted,SportAccord
 spot,GA,brand,Amazon
 srl,GA,semi-restricted,InterNetX Corp.
 stada,NA,brand,STADA Arzneimittel AG
@@ -860,12 +855,12 @@ stc,NA,brand,Saudi Telecom Company
 stcgroup,NA,brand,Saudi Telecom Company
 stockholm,GA,semi-restricted,Stockholms kommun
 storage,GA,unrestricted,XYZ.COM LLC
-store,GA,unrestricted,Radix FZC
-stream,GA,unrestricted,Global Registry Services Limited (Domain Venture Partners)
+store,GA,unrestricted,Radix Technologies Inc. (Radix FZC)
+stream,GA,unrestricted,dot Stream Limited (Domain Venture Partners)
 studio,GA,unrestricted,Donuts
 study,GA,unrestricted,"Registry Services, LLC"
 style,GA,unrestricted,Donuts
-sucks,GA,unrestricted,Vox Populi Registry Inc.
+sucks,GA,unrestricted,Vox Populi Registry Ltd.
 supplies,GA,unrestricted,Donuts
 supply,GA,unrestricted,Donuts
 support,GA,unrestricted,Donuts
@@ -889,7 +884,7 @@ taxi,GA,unrestricted,Donuts
 tci,NA,unrestricted,Emergency Back-End Registry Operator Program - ICANN
 tdk,NA,brand,TDK Corporation
 team,GA,unrestricted,Donuts
-tech,GA,unrestricted,Radix FZC
+tech,GA,unrestricted,Radix Technologies Inc. (Radix FZC)
 technology,GA,unrestricted,Donuts
 temasek,NA,brand,Temasek Holdings (Private) Limited
 tennis,GA,unrestricted,Donuts
@@ -910,7 +905,7 @@ tmall,NA,brand,Alibaba Group Holding Ltd. (Alibaba Group Holding Ltd.)
 today,GA,unrestricted,Donuts
 tokyo,GA,unrestricted,"GMO Registry, Inc."
 tools,GA,unrestricted,Donuts
-top,GA,unrestricted,"Jiangsu Bangning Science & Technology Co.,Ltd."
+top,GA,unrestricted,Hong Kong Zhongze International Limited
 toray,NA,brand,"Toray Industries, Inc."
 toshiba,NA,brand,TOSHIBA Corporation
 total,NA,brand,Total SA
@@ -918,7 +913,7 @@ tours,GA,unrestricted,Donuts
 town,GA,unrestricted,Donuts
 toyota,NA,brand,TOYOTA MOTOR CORPORATION
 toys,GA,unrestricted,Donuts
-trade,GA,unrestricted,Global Registry Services Limited (Domain Venture Partners)
+trade,GA,unrestricted,Elite Registry Limited (Domain Venture Partners)
 trading,GA,semi-restricted,Donuts
 training,GA,unrestricted,Donuts
 travelers,NA,brand,"Travelers TLD, LLC"
@@ -934,16 +929,16 @@ ubank,NA,brand,National Australia Bank Limited
 ubs,NA,brand,UBS AG
 unicom,NA,brand,China United Network Communications Corp. Ltd.
 university,GA,unrestricted,Donuts
-uno,GA,unrestricted,Radix FZC
+uno,GA,unrestricted,Radix Technologies Inc. (Radix FZC)
 uol,NA,brand,UBN INTERNET LTDA.
 ups,NA,brand,"UPS Market Driver, Inc."
 vacations,GA,unrestricted,Donuts
-vana,NA,brand,Internet Naming Co.
+vana,NA,brand,D3 Registry LLC
 vanguard,NA,brand,"The Vanguard Group, Inc."
 vegas,GA,unrestricted,"Dot Vegas, Inc."
 ventures,GA,unrestricted,Donuts
 verisign,NA,brand,"VeriSign, Inc."
-versicherung,GA,restricted,TLD-BOX Registrydienstleistungen GmbH
+versicherung,GA,restricted,tldbox GmbH
 vet,GA,semi-restricted,Donuts
 viajes,GA,unrestricted,Donuts
 video,GA,unrestricted,Donuts
@@ -967,29 +962,29 @@ voyage,GA,unrestricted,Donuts
 wales,GA,unrestricted,Nominet UK
 walmart,NA,brand,"Wal-Mart Stores, Inc."
 walter,NA,brand,Sandvik AB
-wang,GA,unrestricted,Zodiac Registry Limited (Zodiac Holdings Ltd.)
+wang,GA,unrestricted,Zodiac Wang Ltd. (Zodiac Holdings Ltd.)
 wanggou,NA,brand,Amazon
 watch,GA,unrestricted,Donuts
 watches,GA,brand,Donuts
-weather,NA,brand,International Business Machines Corporation
-weatherchannel,NA,brand,International Business Machines Corporation
-webcam,GA,unrestricted,Global Registry Services Limited (Domain Venture Partners)
+weather,NA,brand,"The Weather Channel, LLC"
+weatherchannel,NA,brand,"The Weather Channel, LLC"
+web,SR,unknown,"VeriSign, Inc."
+webcam,GA,unrestricted,dot Webcam Limited (Domain Venture Partners)
 weber,NA,brand,Saint-Gobain Weber SA
-website,GA,unrestricted,Radix FZC
+website,GA,unrestricted,Radix Technologies Inc. (Radix FZC)
 wed,GA,unrestricted,Emergency Back-End Registry Operator Program - ICANN
 wedding,GA,unrestricted,"Registry Services, LLC"
 weibo,NA,brand,Sina Corporation
 weir,NA,brand,Weir Group IP Limited
 whoswho,GA,unrestricted,Who's Who Registry
 wien,GA,semi-restricted,punkt.wien GmbH
-wiki,GA,unrestricted,"Top Level Design, LLC"
+wiki,GA,unrestricted,"Registry Services, LLC"
 williamhill,NA,brand,William Hill Organization Limited
-win,GA,unrestricted,Global Registry Services Limited (Domain Venture Partners)
+win,GA,unrestricted,First Registry Limited (Domain Venture Partners)
 windows,NA,brand,Microsoft Corporation
 wine,GA,unrestricted,Donuts
 winners,NA,brand,"The TJX Companies, Inc."
 wme,NA,brand,"William Morris Endeavor Entertainment, LLC"
-wolterskluwer,NA,brand,Wolters Kluwer N.V.
 woodside,NA,brand,Woodside Petroleum Limited
 work,GA,unrestricted,"Registry Services, LLC"
 works,GA,unrestricted,Donuts
@@ -999,7 +994,6 @@ wtc,NA,brand,"World Trade Centers Association, Inc."
 wtf,GA,unrestricted,Donuts
 xbox,NA,brand,Microsoft Corporation
 xerox,NA,brand,Xerox DNHC LLC
-xihuan,NA,brand,QIHOO 360 Technology Co. Ltd.
 xin,GA,semi-restricted,Elegant Leader Limited (Alibaba Group Holding Ltd.)
 xn--11b4c3d,NA,unrestricted,VeriSign Sarl
 xn--1ck2e1b,GA,unrestricted,Amazon
@@ -1009,12 +1003,12 @@ xn--3bst00m,GA,unrestricted,Eagle Horizon Limited (Zodiac Holdings Ltd.)
 xn--3ds443g,GA,unrestricted,TLD REGISTRY LIMITED
 xn--3pxu8k,NA,unrestricted,VeriSign Sarl
 xn--42c2d9a,NA,unrestricted,VeriSign Sarl
-xn--45q11c,GA,unrestricted,Zodiac Scorpio Limited (Zodiac Holdings Ltd.)
+xn--45q11c,GA,unrestricted,Zodiac Gemini Ltd (Zodiac Holdings Ltd.)
 xn--4gbrim,GA,unrestricted,Helium TLDs Ltd
 xn--55qw42g,NA,restricted,China Organizational Name Administration Center
-xn--55qx5d,GA,semi-restricted,Computer Network Information Center of Chinese Academy of Sciences China Internet Network Information Center
+xn--55qx5d,GA,semi-restricted,China Internet Network Information Center (CNNIC)
 xn--5su34j936bgsg,NA,brand,Shangri‐La International Hotel Management Limited
-xn--5tzm5g,GA,unrestricted,Global Website TLD Asia Limited
+xn--5tzm5g,GA,unrestricted,Donuts
 xn--6frz82g,GA,unrestricted,Donuts
 xn--6qq986b3xl,GA,unrestricted,Tycoon Treasure Limited (Zodiac Holdings Ltd.)
 xn--80adxhks,GA,unrestricted,Foundation for Assistance for Internet Technologies and Infrastructure Development (FAITID)
@@ -1048,17 +1042,17 @@ xn--fzys8d69uvgm,NA,brand,PCCW Enterprises Limited
 xn--g2xx48c,GA,unrestricted,"Nawang Heli(Xiamen) Network Service Co., LTD."
 xn--gckr3f0f,GA,unrestricted,Amazon
 xn--gk3at1e,NA,unrestricted,Amazon
-xn--hxt814e,GA,unrestricted,Zodiac Libra Limited (Zodiac Holdings Ltd.)
+xn--hxt814e,GA,unrestricted,Zodiac Taurus Ltd. (Zodiac Holdings Ltd.)
 xn--i1b6b1a6a2e,GA,unrestricted,Public Interest Registry (PIR)
 xn--imr513n,GA,restricted,Internet DotTrademark Organisation Limited
-xn--io0a7i,GA,semi-restricted,Computer Network Information Center of Chinese Academy of Sciences China Internet Network Information Center
+xn--io0a7i,GA,semi-restricted,China Internet Network Information Center (CNNIC)
 xn--j1aef,NA,unrestricted,VeriSign Sarl
 xn--jlq480n2rg,NA,brand,Amazon
 xn--jvr189m,GA,unrestricted,Amazon
 xn--kcrx77d1x4a,NA,brand,Koninklijke Philips N.V.
 xn--kput3i,GA,unrestricted,"Beijing RITT-Net Technology Development Co., Ltd"
 xn--mgba3a3ejt,NA,brand,Aramco Services Company
-xn--mgba7c0bbn0a,NA,brand,Crescent Holding GmbH
+xn--mgba7c0bbn0a,NA,brand,Competrol (Luxembourg) Sarl
 xn--mgbab2bd,GA,unrestricted,CORE Association
 xn--mgbca7dzdo,GA,brand,Abu Dhabi Systems and Information Centre
 xn--mgbi4ecexp,NA,brand,Pontificium Consilium de Comunicationibus Socialibus
@@ -1071,7 +1065,7 @@ xn--ngbrx,NA,restricted,League of Arab States
 xn--nqv7f,GA,unrestricted,Public Interest Registry (PIR)
 xn--nqv7fs00ema,NA,unrestricted,Public Interest Registry (PIR)
 xn--nyqy26a,GA,semi-restricted,Stable Tone Limited
-xn--otu796d,GA,restricted,Dot Trademark TLD Holding Company Limited
+xn--otu796d,GA,restricted,Jiang Yu Liang Cai Technology Company Limited
 xn--p1acf,GA,unrestricted,Rusnames Limited
 xn--pssy2u,NA,unrestricted,VeriSign Sarl
 xn--q9jyb4c,GA,unrestricted,Google
@@ -1086,7 +1080,7 @@ xn--unup4y,GA,unrestricted,Donuts
 xn--vermgensberater-ctb,NA,brand,Deutsche Vermögensberatung Aktiengesellschaft DVAG (Deutsche Vermögensberatung AG)
 xn--vermgensberatung-pwb,NA,brand,Deutsche Vermögensberatung Aktiengesellschaft DVAG (Deutsche Vermögensberatung AG)
 xn--vhquv,GA,unrestricted,Donuts
-xn--vuq861b,GA,unrestricted,"Beijing Tele-info Network Technology Co., Ltd."
+xn--vuq861b,GA,unrestricted,"Beijing Tele-info Technology Co., Ltd."
 xn--w4r85el8fhu5dnra,NA,brand,Kerry Trading Co. Limited
 xn--w4rs40l,NA,brand,Kerry Trading Co. Limited
 xn--xhq521b,GA,unrestricted,"Guangzhou YU Wei Information Technology Co., Ltd."
@@ -1095,16 +1089,16 @@ xyz,GA,unrestricted,XYZ.COM LLC
 yachts,GA,restricted,XYZ.COM LLC
 yahoo,NA,brand,Yahoo! Inc.
 yamaxun,NA,unrestricted,Amazon
-yandex,NA,brand,Yandex Europe B.V.
+yandex,NA,brand,"YANDEX, LLC"
 yodobashi,NA,brand,"YODOBASHI CAMERA CO.,LTD."
 yoga,GA,unrestricted,"Registry Services, LLC"
 yokohama,GA,unrestricted,"GMO Registry, Inc."
 you,NA,unrestricted,Amazon
 youtube,NA,brand,Google
-yun,NA,brand,QIHOO 360 Technology Co. Ltd.
+yun,NA,brand,"Beijing Qihu Keji Co., Ltd."
 zappos,NA,brand,Amazon
-zara,NA,brand,"Industria de Diseño Textil, S.A."
+zara,NA,brand,"Industria de Diseño Textil, S.A. (INDITEX, S.A.)"
 zero,NA,brand,Amazon
 zip,GA,unrestricted,Google
 zone,GA,unrestricted,Donuts
-zuerich,GA,semi-restricted,Kanton Zürich
+zuerich,GA,semi-restricted,Kanton Zürich (Canton of Zurich)
