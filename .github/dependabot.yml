@@ -6,8 +6,12 @@ updates:
       time: "04:00"
       interval: weekly
       timezone: Asia/Calcutta
+    cooldown:
+      default-days: 7
   - package-ecosystem: "bundler"
     vendor: true
     directory: "/"
     schedule:
       interval: "weekly"
+    cooldown:
+      default-days: 7
